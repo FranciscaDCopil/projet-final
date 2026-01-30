@@ -7,7 +7,7 @@ et de proposer des recommandations concrètes pour optimiser la prise en charge 
 - Power BI
 - SQL (mySQL)
 ## Contenu
-- Notebook.ipynb : Notebook
+- Notebook.ipynb & modelisation.ipynb : Notebooks
 - Tableaudebord_projetfinal.pbix : Power BI
 - Rapport_Projetfinal.pdf : Rapport 
 - Présentation orale : Présentation Power Point
